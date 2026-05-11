@@ -1,0 +1,121 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2013 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 64-Bit
+# Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+# Date created = 16:04:58  November 03, 2025
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		JacobFox1_KylerMcCandless2_RyanBowman3_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CEBA4F23C7
+set_global_assignment -name TOP_LEVEL_ENTITY JacobFox1_KylerMcCandless2_RyanBowman3
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "16:04:58  NOVEMBER 03, 2025"
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PACKAGE FBGA
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 484
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 7
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_global_assignment -name AHDL_FILE lpm_divide0.tdf
+set_global_assignment -name AHDL_FILE lpm_constant1.tdf
+set_global_assignment -name AHDL_FILE lpm_constant0.tdf
+set_global_assignment -name BSF_FILE updwcnt.bsf
+set_global_assignment -name BSF_FILE mod10delay.bsf
+set_global_assignment -name BSF_FILE fsm.bsf
+set_global_assignment -name BSF_FILE divnfreq.bsf
+set_global_assignment -name BSF_FILE binbcddes.bsf
+set_global_assignment -name BSF_FILE bin27seg.bsf
+set_global_assignment -name BDF_FILE binbcddes.bdf
+set_global_assignment -name AHDL_FILE divnfreq.tdf
+set_global_assignment -name AHDL_FILE mod10delay.tdf
+set_global_assignment -name AHDL_FILE bin27seg.tdf
+set_global_assignment -name AHDL_FILE updwncnt.tdf
+set_global_assignment -name AHDL_FILE fsm.tdf
+set_global_assignment -name BDF_FILE JacobFox1_KylerMcCandless2_RyanBowman3.bdf
+set_location_assignment PIN_U7 -to reset
+set_location_assignment PIN_M9 -to sysCLK
+set_location_assignment PIN_M6 -to Pk
+set_location_assignment PIN_M7 -to Lv
+set_location_assignment PIN_U13 -to L0Gate
+set_location_assignment PIN_AA2 -to L0Full
+set_location_assignment PIN_AA1 -to L1Full
+set_location_assignment PIN_V13 -to L1Gate
+set_location_assignment PIN_T13 -to L2Gate
+set_location_assignment PIN_T12 -to L3Gate
+set_location_assignment PIN_W2 -to L2Full
+set_location_assignment PIN_Y3 -to L3Full
+set_location_assignment PIN_U21 -to Hex_0[0]
+set_location_assignment PIN_V21 -to Hex_0[1]
+set_location_assignment PIN_W22 -to Hex_0[2]
+set_location_assignment PIN_W21 -to Hex_0[3]
+set_location_assignment PIN_Y22 -to Hex_0[4]
+set_location_assignment PIN_Y21 -to Hex_0[5]
+set_location_assignment PIN_AA22 -to Hex_0[6]
+set_location_assignment PIN_U22 -to Hex_1[6]
+set_location_assignment PIN_AA17 -to Hex_1[5]
+set_location_assignment PIN_AB18 -to Hex_1[4]
+set_location_assignment PIN_AA18 -to Hex_1[3]
+set_location_assignment PIN_AA19 -to Hex_1[2]
+set_location_assignment PIN_AB20 -to Hex_1[1]
+set_location_assignment PIN_AA20 -to Hex_1[0]
+set_location_assignment PIN_AB21 -to Hex_2[6]
+set_location_assignment PIN_AB22 -to Hex_2[5]
+set_location_assignment PIN_V14 -to Hex_2[4]
+set_location_assignment PIN_Y14 -to Hex_2[3]
+set_location_assignment PIN_AA10 -to Hex_2[2]
+set_location_assignment PIN_AB17 -to Hex_2[1]
+set_location_assignment PIN_Y19 -to Hex_2[0]
+set_location_assignment PIN_V19 -to Hex_3[6]
+set_location_assignment PIN_V18 -to Hex_3[5]
+set_location_assignment PIN_U17 -to Hex_3[4]
+set_location_assignment PIN_V16 -to Hex_3[3]
+set_location_assignment PIN_Y17 -to Hex_3[2]
+set_location_assignment PIN_W16 -to Hex_3[1]
+set_location_assignment PIN_Y16 -to Hex_3[0]
+set_location_assignment PIN_W19 -to Hex_5_Delay[6]
+set_location_assignment PIN_C2 -to Hex_5_Delay[5]
+set_location_assignment PIN_C1 -to Hex_5_Delay[4]
+set_location_assignment PIN_P14 -to Hex_5_Delay[3]
+set_location_assignment PIN_T14 -to Hex_5_Delay[2]
+set_location_assignment PIN_M8 -to Hex_5_Delay[1]
+set_location_assignment PIN_N9 -to Hex_5_Delay[0]
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
